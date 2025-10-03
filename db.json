@@ -1,0 +1,91 @@
+{
+  "pipelineStages": {
+    "lead": [
+      { "id": 1, "name": "Novo", "orderIndex": 1 },
+      { "id": 2, "name": "Contactado", "orderIndex": 2 },
+      { "id": 3, "name": "Em Avaliação", "orderIndex": 3 },
+      { "id": 4, "name": "Qualificado", "orderIndex": 4 },
+      { "id": 5, "name": "Não Qualificado", "orderIndex": 5 }
+    ],
+    "deal": [
+      { "id": 6, "name": "Prospecção", "orderIndex": 1 },
+      { "id": 7, "name": "Proposta Enviada", "orderIndex": 2 },
+      { "id": 8, "name": "Negociação", "orderIndex": 3 },
+      { "id": 9, "name": "Fechado - Ganho", "orderIndex": 4 },
+      { "id": 10, "name": "Fechado - Perdido", "orderIndex": 5 }
+    ]
+  },
+  "leads": [
+    {
+      "id": 1,
+      "name": "Empresa XYZ - Sistema CRM",
+      "source": "Website",
+      "status": "Novo",
+      "stageId": 1,
+      "assignedTo": 1,
+      "customerId": null,
+      "createdAt": "2024-01-15T00:00:00.000Z",
+      "updatedAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "João Silva - Consultoria TI",
+      "source": "Indicação",
+      "status": "Contactado",
+      "stageId": 2,
+      "assignedTo": 2,
+      "customerId": 2,
+      "createdAt": "2024-01-10T00:00:00.000Z",
+      "updatedAt": "2024-01-16T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Tecno Solutions - ERP",
+      "source": "Feira",
+      "status": "Em Avaliação",
+      "stageId": 3,
+      "assignedTo": 1,
+      "customerId": 3,
+      "createdAt": "2024-01-08T00:00:00.000Z",
+      "updatedAt": "2024-01-17T00:00:00.000Z"
+    }
+  ],
+  "deals": [
+    {
+      "id": 1,
+      "title": "Implementação CRM - Empresa ABC",
+      "value": 15000.00,
+      "stage": "Proposta Enviada",
+      "stageId": 7,
+      "probability": 70,
+      "assignedTo": 1,
+      "customerId": 1,
+      "leadId": 1,
+      "createdAt": "2024-01-12T00:00:00.000Z",
+      "updatedAt": "2024-01-18T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Licenças Software - João Silva",
+      "value": 8500.00,
+      "stage": "Negociação",
+      "stageId": 8,
+      "probability": 85,
+      "assignedTo": 2,
+      "customerId": 2,
+      "leadId": 2,
+      "createdAt": "2024-01-14T00:00:00.000Z",
+      "updatedAt": "2024-01-19T00:00:00.000Z"
+    }
+  ],
+  "users": [
+    { "id": 1, "name": "João Silva" },
+    { "id": 2, "name": "Maria Santos" },
+    { "id": 3, "name": "Pedro Costa" }
+  ],
+  "customers": [
+    { "id": 1, "name": "Empresa ABC Lda" },
+    { "id": 2, "name": "João Pereira" },
+    { "id": 3, "name": "Tecno Solutions" }
+  ]
+}
